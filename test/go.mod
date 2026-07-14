@@ -1,6 +1,6 @@
 module github.com/rlmckenney/cst8918-w24-h06-tslint
 
-go 1.22.0
+go 1.22
 
 require (
 	cloud.google.com/go v0.110.0 // indirect
