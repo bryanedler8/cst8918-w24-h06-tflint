@@ -10,7 +10,7 @@ resource "azurerm_public_ip" "webserver" {
   location            = azurerm_resource_group.rg.location
   resource_group_name = azurerm_resource_group.rg.name
   allocation_method   = "Static"
-  sku                 = "Standard"  # Changed from Basic (default) to Standard
+  sku                 = "Standard" # Changed from Basic (default) to Standard
 }
 
 # Define the virtual network
