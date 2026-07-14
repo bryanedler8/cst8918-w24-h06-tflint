@@ -10,7 +10,7 @@ import (
 
 // You normally want to run this under a separate "Testing" subscription
 // For lab purposes you will use your assigned subscription under the Cloud Dev/Ops program tenant
-var subscriptionID string = "<your-subscription-id>"
+var subscriptionID string = "87a7d6ad-dd69-4154-9d6b-9ec7334b43f9" // Replace with your actual subscription ID
 
 func TestAzureLinuxVMCreation(t *testing.T) {
 	terraformOptions := &terraform.Options{
@@ -18,7 +18,9 @@ func TestAzureLinuxVMCreation(t *testing.T) {
 		TerraformDir: "../",
 		// Override the default terraform variables
 		Vars: map[string]interface{}{
-			"labelPrefix": "<your-college-username>",
+			"label_prefix":   "edle0001", // Changed from labelPrefix to label_prefix
+			"region":         "canadacentral",         // Added region variable
+			"admin_username": "azureadmin",            // Added admin_username variable
 		},
 	}
 
